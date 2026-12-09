@@ -1,0 +1,96 @@
+# AQUASMART 🐟💧
+
+### Sistem Cerdas Pemantauan dan Pengendalian Kualitas Air Aquarium Berbasis Internet of Things (IoT)
+
+**Proyek Ujian Tengah Semester (UTS)**  
+Mata Kuliah: Pengantar Rekayasa dan Desain  
+Program Studi: Teknik Komputer  
+Institut Teknologi Batam (ITEBA)  
+Tahun Akademik: 2026/2027
+
+---
+
+## 👨‍🎓 Identitas Mahasiswa
+
+| Keterangan | Informasi |
+|---|---|
+| Nama | Muhammad Nurhaadi Alsak |
+| NIM | 2622026 |
+| Dosen Pengampu | Zainul Munir, S.T., Me.TC |
+| Program Studi | Teknik Komputer |
+| Institusi | Institut Teknologi Batam |
+
+---
+
+## 📌 1. Deskripsi Proyek
+
+AquaSmart merupakan rancangan sistem cerdas berbasis Internet of Things (IoT) yang bertujuan untuk memantau dan membantu mengendalikan kualitas air aquarium secara otomatis.
+
+Sistem dirancang untuk memantau tiga parameter utama, yaitu:
+- Suhu air.
+- Tingkat pH air.
+- Tingkat kekeruhan air.
+
+Data sensor diproses menggunakan mikrokontroler ESP32 untuk ditampilkan melalui dashboard IoT.
+
+## 🎯 2. Tujuan Proyek
+
+1. Memantau kondisi air aquarium secara real-time.
+2. Membantu menjaga kualitas air aquarium.
+3. Memberikan peringatan ketika parameter air berada di luar batas yang ditentukan.
+4. Mengembangkan sistem pengendalian otomatis menggunakan aktuator.
+5. Menerapkan teknologi IoT dalam bidang pemeliharaan ikan.
+
+## ⚙️ 3. Komponen Utama
+
+| Komponen | Fungsi |
+|---|---|
+| ESP32 | Pengolahan data dan konektivitas Wi-Fi |
+| DS18B20 | Pengukuran suhu air |
+| Sensor pH | Pengukuran tingkat keasaman |
+| Sensor Turbidity | Pengukuran kekeruhan |
+| Relay | Pengendalian aktuator |
+| Pompa Air | Sirkulasi air |
+| Aerator | Membantu suplai oksigen |
+
+## 🔄 4. Cara Kerja Sistem
+
+1. Sensor membaca kondisi air aquarium.
+2. ESP32 menerima dan memproses data sensor.
+3. Data dikirimkan ke dashboard IoT.
+4. Sistem membandingkan hasil pembacaan dengan batas parameter yang ditentukan.
+5. Sistem memberikan notifikasi dan mengendalikan aktuator sesuai aturan yang dirancang.
+
+## 🧩 5. Arsitektur Sistem
+
+Sensor Suhu, pH, dan Turbidity  
+↓  
+ESP32  
+↓  
+Pengolahan Data  
+↓  
+Dashboard IoT dan Sistem Notifikasi  
+↓  
+Pengendalian Pompa dan Aerator
+
+## 📂 6. Struktur Repository
+
+- `01-Laporan-Perancangan`: laporan perancangan proyek.
+- `02-Analisis-Perancangan`: matriks keputusan, analisis sensitivitas, dan BOM.
+- `03-Diagram-dan-Desain`: diagram blok, flowchart, dan skema rangkaian.
+- `04-Poster`: poster proyek AquaSmart.
+- `05-Program-ESP32`: program mikrokontroler.
+- `06-Dokumentasi-Pengujian`: dokumentasi pengujian sistem.
+- `07-Referensi`: sumber referensi dan datasheet.
+
+## 🚧 7. Status Pengembangan
+
+**Status: Tahap perancangan dan pengembangan prototipe.**
+
+Dokumentasi, implementasi perangkat keras, pemrograman, dan pengujian akan diperbarui sesuai perkembangan proyek.
+
+## 🏫 8. Informasi Akademik
+
+Proyek ini disusun sebagai bagian dari tugas Ujian Tengah Semester mata kuliah Pengantar Rekayasa dan Desain, Program Studi Teknik Komputer, Institut Teknologi Batam.
+
+**AQUASMART — Air Sehat, Ikan Sehat, Hidup Lebih Baik.**
